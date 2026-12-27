@@ -43,6 +43,11 @@ I actively work in enterprise IT operations and **cybersecurity (Blue Team / SOC
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=eberksahin&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eberksahin&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+  <img src="https://streak-stats.demolab.com?user=eberksahin&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=eberksahin&theme=github-compact&bg_color=0d1117&hide_border=true" alt="GitHub Activity Graph" />
 </div>
