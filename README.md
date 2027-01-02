@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 
-I actively work in enterprise IT operations and **cybersecurity (Blue Team / SOC)**. Across cybersecurity, automation, and digital media, I build working tools and systems using **vibe coding** (AI-assisted rapid prototyping and development).
+I actively work in enterprise IT operations. Across cybersecurity, automation, and digital media, I build working tools and systems using **vibe coding** (AI-assisted rapid prototyping and development).
 
 ---
 
